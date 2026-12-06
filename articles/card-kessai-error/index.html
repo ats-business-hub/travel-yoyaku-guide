@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宿やツアーのネット予約で、カード決済が通らないとき。本人認証（3Dセキュア）、利用可能枠、名義と住所の入力を確かめる順番と、二重予約を防ぐ確認｜旅の予約ノート</title>
+  <meta name="description" content="宿泊予約サイトや旅行会社のサイトで、最後のカード決済の画面でエラーになり、予約が完了しないことがあります。ネット決済で広がった本人認証（EMV 3-Dセキュア）の画面、利用可能枠、カードの名義や有効期限の入力、海外サイトの決済などで確かめる順番と、何度も試す前に「予約が成立していないか」を確かめる方法を整理します。予約の成立や空室は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="宿やツアーのネット予約で、カード決済が通らないとき。本人認証（3Dセキュア）、利用可能枠、名義と住所の入力を確かめる順番と、二重予約を防ぐ確認｜旅の予約ノート">
+  <meta property="og:description" content="宿泊予約サイトや旅行会社のサイトで、最後のカード決済の画面でエラーになり、予約が完了しないことがあります。ネット決済で広がった本人認証（EMV 3-Dセキュア）の画面、利用可能枠、カードの名義や有効期限の入力、海外サイトの決済などで確かめる順番と、何度も試す前に「予約が成立していないか」を確かめる方法を整理します。予約の成立や空室は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/travel-yoyaku-guide/articles/card-kessai-error/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">旅</span>
+          <span class="brand-text">
+            <span class="brand-name">旅の予約ノート</span>
+            <span class="brand-tag">旅行予約・宿・ツアーの確認点</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/tours/">ツアー・企画旅行</a></li>
+          <li><a href="../../categories/stay/">宿・ホテル</a></li>
+          <li><a href="../../categories/timing/">予約時期と取消</a></li>
+          <li><a href="../../categories/group/">家族・グループ</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/timing/">予約時期と取消</a> ／ 宿やツアーのネット予約で、カード決済が通らないとき。本人認証（3Dセキュア）、利用可能枠、名義と住所の入力を確かめる順番と、二重予約を防ぐ確認</nav>
+        <p class="kicker">予約時期と取消</p>
+        <h1>宿やツアーのネット予約で、カード決済が通らないとき。本人認証（3Dセキュア）、利用可能枠、名義と住所の入力を確かめる順番と、二重予約を防ぐ確認</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-06　記述の基準日：2026-12-06　更新日：2026-12-06</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。</p>
+        <div class="article-body">
+<p class="next-step-jump"><a href="#next-step">▶ 比べる点と窓口の例は「次のステップ」へ（広告を含みます）</a></p>
+          <p>年末年始や連休の宿・ツアーを、ネットで予約しようとして、最後のカード決済の画面で「決済できませんでした」と表示されることがあります。空室が少ない時期ほど焦って何度も試したくなりますが、原因を確かめずに繰り返すと、二重に予約されたり、カードが一時的に使えなくなったりすることもあります。</p>
+<p>この記事は、宿やツアーのネット予約でカード決済が通らないときに、確かめる順番を整理したものです。原因はカード会社・予約サイト・決済の仕組みによって違うため、最終的にはカード会社と予約先の案内で確認してください。予約の成立や空室は保証できません。</p>
+<h2>まず、予約が成立していないかを確かめる</h2>
+<p>エラーが出ても、予約や決済が途中まで進んでいることがあります。もう一度申し込む前に、次を確かめます。</p>
+<ol>
+<li>予約サイトのマイページ（予約一覧）に、その予約が入っていないか</li>
+<li>予約完了メール、または受付メールが届いていないか（迷惑メールのフォルダも）</li>
+<li>カード会社のアプリやWeb明細に、利用の記録（売上の承認）が出ていないか</li>
+</ol>
+<p>予約一覧にもメールにも何もなく、カードの利用の記録もなければ、予約は成立していないと考えられます。判断がつかないときは、予約サイトの問い合わせ窓口に確認してから申し込み直すと、二重予約を防げます。予約確認メールの読み方は<a href="../../articles/yoyaku-kakunin-mail/">宿やツアーの予約確認メールが届かないとき、予約が成立しているかを確かめる順番</a>で整理しています。</p>
+<h2>決済が通らない主な原因と、確かめること</h2>
+<table>
+<thead>
+<tr>
+<th>原因の例</th>
+<th>確かめること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本人認証（3Dセキュア）が完了していない</td>
+<td>カード会社の認証画面やアプリの通知で、ワンタイムパスワードや生体認証を済ませたか</td>
+</tr>
+<tr>
+<td>入力の誤り</td>
+<td>カード番号、有効期限、セキュリティコード、名義（ローマ字）の入力</td>
+</tr>
+<tr>
+<td>利用可能枠が足りない</td>
+<td>旅行代金とほかの利用の合計が、利用可能枠を超えていないか</td>
+</tr>
+<tr>
+<td>カード会社の不正利用の検知</td>
+<td>高額・深夜・海外サイトでの決済で、一時的に止められていないか</td>
+</tr>
+<tr>
+<td>使えないカードの種類</td>
+<td>予約サイトが受け付けるカードのブランド、デビットカード・プリペイドカードの扱い</td>
+</tr>
+<tr>
+<td>通信や画面の切れ</td>
+<td>認証の途中でアプリを切り替えた、時間がかかりすぎて画面が切れた</td>
+</tr>
+</tbody>
+</table>
+<h2>本人認証（3Dセキュア）の画面</h2>
+<p>ネットでのカード決済では、カード会社が本人であることを確かめる「本人認証（EMV 3-Dセキュア）」の画面が出ることが増えています。経済産業省とクレジット取引セキュリティ対策協議会は、EC加盟店に対して、2025年3月末までに原則としてEMV 3-Dセキュアを導入する方針を示していました。</p>
+<ul>
+<li>認証の方法は、カード会社によって違う（SMSのワンタイムパスワード、カード会社のアプリでの承認、パスワードなど）</li>
+<li>携帯電話番号やメールアドレスを、カード会社に登録していないと認証できない場合がある</li>
+<li>認証の画面で時間がかかると、予約の画面が切れることがある</li>
+</ul>
+<p>本人認証の設定や登録の方法は、カード会社の公式の案内で確認してください。予約の直前ではなく、旅行を検討し始めた段階で、カード会社のアプリやWebの会員サービスに登録しておくと慌てずに済みます。</p>
+<h2>名義・住所・有効期限</h2>
+<ul>
+<li><strong>名義</strong>：カードに印字されたローマ字のとおりに入れる。宿泊者とカード名義人が違う場合の扱いは、予約サイトの案内で確かめる</li>
+<li><strong>有効期限</strong>：旅行の日ではなく、決済の日に有効なカードか。ツアーの残金の引き落とし日にも有効か</li>
+<li><strong>住所・電話番号</strong>：カード会社に登録した内容と、入力した内容が違うと、認証で止まることがある</li>
+</ul>
+<p>ツアーは、申込金と残金の支払いの時期が分かれていることがあります。残金の決済の時期は<a href="../../articles/tour-shiharai-kigen/">ツアーの申込金と残金の支払期限は、申込の直後に確認する</a>で整理しています。</p>
+<h2>決済が通らないときの選択肢</h2>
+<ul>
+<li>カード会社に連絡し、止められている理由を確かめる（不正利用の検知なら、本人確認のあとで使えるようになることがある）</li>
+<li>別のカードで申し込む</li>
+<li>現地払いのプランがあれば、現地払いに切り替える（取消条件が変わることがあるので確かめる。<a href="../../articles/jizen-genchi-kessai/">宿泊の事前決済と現地決済は、取消と変更の条件がどう違うか</a>）</li>
+<li>旅行会社なら、店舗や電話での申し込み、振込の支払いを受け付けているか確かめる</li>
+</ul>
+<p>空室を確保したいからといって、別々のサイトで同じ宿を並行して申し込むと、両方が成立して取消料がかかることがあります。仮押さえの扱いについては<a href="../../articles/kari-yoyaku-osae/">宿やツアーは「仮予約」「仮押さえ」できるか。予約が成立する時点、申込金の扱い、取消料がかからない期間を確認する</a>も見てください。</p>
+<h2>宿・ツアーを予約する窓口の例</h2>
+<p><strong>広告（PR）。</strong>支払い方法の選択肢（事前のカード決済、現地払いなど）を確認しながら宿やツアーを探す窓口の一例として、宿なら<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4H+585296+14CS+691UQ" target="_blank" rel="sponsored nofollow noopener noreferrer">じゃらんnet</a>や<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4H+4HCK16+4ZCO+60WN6" target="_blank" rel="sponsored nofollow noopener noreferrer">Yahoo!トラベル</a>、ツアーなら<a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788794&amp;pid=892751832&amp;vc_url=https%3A%2F%2Fwww.jtb.co.jp%2Fkokunai-hotel%2F" target="_blank" rel="sponsored nofollow noopener noreferrer">JTB</a><img class="aff-beacon" src="https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3788794&amp;pid=892751832" width="1" height="1" alt="" loading="lazy">があります。使えるカードの種類、本人認証の画面、支払いの時期は、サイト・プラン・時期によって違います（最新の内容は<span class="unverified">未確認</span>）。特定のサービスを勧めるものではなく、予約の成立や空室、最安は保証できません。最新の料金・条件は公式サイトでご確認ください。</p>
+<h2>よくある質問</h2>
+<p><strong>エラーのあと、カードの明細に金額が出ています。予約は成立していますか。</strong> 決済の承認だけが残り、予約は成立していないこともあれば、その逆もあります。予約サイトのマイページと問い合わせ窓口で、予約の有無を確かめてください。承認だけが残った場合の扱いは、カード会社に確認してください。</p>
+<p><strong>何回も試したら、カードが使えなくなりました。</strong> 短い時間に何度も決済を試すと、カード会社が不正利用を疑って一時的に止めることがあります。カード会社に連絡して確かめてください。</p>
+<p><strong>家族のカードで、自分の旅行を予約してもよいですか。</strong> カード会員規約では、本人以外の利用を認めていないのが一般的です。家族カードの発行など、カード会社の案内に沿った方法を確かめてください。</p>
+<p><strong>海外のホテルの予約サイトでだけ、決済が通りません。</strong> 海外での決済の扱いや、通貨の違いで止まることがあります。カード会社に、海外サイトでの利用に制限がないか確かめてください。</p>
+<h2>まとめ</h2>
+<ul>
+<li>申し込み直す前に、予約一覧・メール・カードの利用の記録で、予約が成立していないかを確かめる</li>
+<li>本人認証（3Dセキュア）の登録と、入力の内容（名義・有効期限・住所）を見直す</li>
+<li>利用可能枠と、カード会社の不正利用の検知も原因になる</li>
+<li>同じ宿を並行して申し込まない。二重予約は取消料の原因になる</li>
+<li>最新の条件は、カード会社と予約先の公式案内でご確認ください</li>
+</ul>
+<section class="next-step" id="next-step">
+<h2>次のステップ：公式ページで確認する</h2>
+<p><strong>広告（PR）。</strong>宿やツアーの条件を公式案内で確認するための窓口の一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4H+585296+14CS+691UQ" target="_blank" rel="sponsored nofollow noopener noreferrer">じゃらんnet</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4H+4HCK16+4ZCO+60WN6" target="_blank" rel="sponsored nofollow noopener noreferrer">Yahoo!トラベル</a>、<a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788794&amp;pid=892751832&amp;vc_url=https%3A%2F%2Fwww.jtb.co.jp%2Fkokunai-hotel%2F" target="_blank" rel="sponsored nofollow noopener noreferrer">JTB</a>があります。推奨ではありません。空室、最安値、旅程の成立は保証しません。最新情報は公式サイトでご確認ください。</p>
+<p>関連する確認は、<a href="../../articles/jizen-genchi-kessai/">宿泊の事前決済と現地決済は、取消と変更の条件がどう違うか</a>、<a href="../../articles/yoyaku-kakunin-mail/">宿やツアーの予約確認メールが届かないとき、予約が成立しているかを確かめる順番</a>、<a href="../../articles/kari-yoyaku-osae/">宿やツアーは「仮予約」「仮押さえ」できるか。予約が成立する時点、申込金の扱い、取消料がかからない期間を確認する</a>も見てください。</p>
+</section>
+
+        </div>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。確認できていない事項は「未確認」と表示しています。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/renzoku-nenmatsu-junbi/">年末年始の旅行・連休の宿を取る前に、先に決めておくこと</a></li><li><a href="../../articles/sokiyoyaku-chokuzen/">早期予約と直前予約は、どちらが得かではなく、何を犠牲にするかの話</a></li><li><a href="../../articles/bin-chien-kekko/">飛行機付きツアーで遅延・欠航が起きたとき、先に確認する相手</a></li><li><a href="../../articles/nenmatsu-chokuzen-yado/">年末年始の旅行で、直前に宿を予約するときの確認の順番</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/tours/">ツアー・企画旅行</a></li>
+          <li><a href="../../categories/stay/">宿・ホテル</a></li>
+          <li><a href="../../categories/timing/">予約時期と取消</a></li>
+          <li><a href="../../categories/group/">家族・グループ</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/toushi-fx-nyumon/">はじめての投資・FX入門</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　旅行予約・宿・ツアーの確認点</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。確認できていない事項は「未確認」と表示します。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
